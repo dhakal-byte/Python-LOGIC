@@ -35,11 +35,11 @@ if __name__ == "__main__":
     student = Student()
     
     while(True):
-        welcomeMsg = '''\n ====== Welcome to Central Library ======
+        welcomeMsg = '''\n ====== Welcome to DHAKAL Library ======
         Please choose an option:
         1. List all the books
         2. Request a book
-        3. Add/Return a book
+        3. Add/Return a book  YIPEE YOU CAN ADD BOOK THATS AWESOME DUDE
         4. Exit the Library
         '''
         print(welcomeMsg)
@@ -51,7 +51,8 @@ if __name__ == "__main__":
         elif a == 3:
             centraLibrary.returnBook(student.returnBook())
         elif a == 4:
-            print("Thanks for choosing Central Library. Have a great day ahead!")
+            print("Thanks for choosing Central Library. Have a great day ahead! STAY HAPPY AND FRESH GOOD NIGHT")
             exit()
         else:
             print("Invalid Choice!")
+
